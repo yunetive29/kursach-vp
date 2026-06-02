@@ -1,0 +1,179 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<problem revision="20" short-name="ababa-palindrome" url="https://polygon.codeforces.com/p755gk3/SS_yunetive39/ababa-palindrome">
+    <names>
+        <name language="russian" value="Хорошие палиндромы"/>
+    </names>
+    <statements>
+        <statement charset="UTF-8" language="russian" mathjax="true" path="statements/russian/problem.tex" type="application/x-tex"/>
+        <statement charset="UTF-8" language="russian" mathjax="true" path="statements/.html/russian/problem.html" type="text/html"/>
+        <statement language="russian" path="statements/.pdf/russian/problem.pdf" type="application/pdf"/>
+    </statements>
+    <judging cpu-name="Intel(R) Core(TM) i3-8100 CPU @ 3.60GHz" cpu-speed="3600" input-file="" output-file="" run-count="1">
+        <testset name="tests">
+            <time-limit>2000</time-limit>
+            <memory-limit>536870912</memory-limit>
+            <test-count>37</test-count>
+            <input-path-pattern>tests/%02d</input-path-pattern>
+            <answer-path-pattern>tests/%02d.a</answer-path-pattern>
+            <tests>
+                <test method="manual" points="0.0" sample="true"/>
+                <test method="manual" points="0.0" sample="true"/>
+                <test cmd="gen -max_n=30 -max_q=30" method="generated" points="1.0"/>
+                <test cmd="gen -max_n=60 -max_q=60" method="generated" points="1.0"/>
+                <test cmd="gen -max_n=70 -max_q=70" method="generated" points="2.0"/>
+                <test cmd="gen -max_n=90 -max_q=90" method="generated" points="2.0"/>
+                <test cmd="gen -mode=random -min_n=100 -max_n=100 -min_n=100 -max_q=100" method="generated" points="4.0"/>
+                <test cmd="gen -mode=big_palindrome -min_n=100 -max_n=100 -min_n=100 -max_q=100" method="generated" points="2.0"/>
+                <test cmd="gen -mode=simple_str -min_n=40000 -max_n=50000 -min_q=40000 -max_q=50000" method="generated" points="3.0"/>
+                <test cmd="gen -mode=simple_str -min_n=60000 -max_n=70000 -min_q=60000 -max_q=70000" method="generated" points="2.0"/>
+                <test cmd="gen -mode=simple_str -min_n=80000 -max_n=85000 -min_q=80000 -max_q=85000" method="generated" points="3.0"/>
+                <test cmd="gen -mode=simple_str -min_n=90000 -max_n=100000 -min_q=90000 -max_q=100000" method="generated" points="2.0"/>
+                <test cmd="gen -mode=simple_str -min_n=100000 -max_n=100000 -min_n=100000 -max_q=100000" method="generated" points="2.0"/>
+                <test cmd="gen -max_n=1500 -max_q=1500" method="generated" points="2.0"/>
+                <test cmd="gen -max_n=3000 -max_q=3000" method="generated" points="2.0"/>
+                <test cmd="gen -max_n=4000 -max_q=4000" method="generated" points="3.0"/>
+                <test cmd="gen -max_n=5000 -max_q=5000" method="generated" points="3.0"/>
+                <test cmd="gen -mode=random -min_n=5000 -max_n=5000 -min_n=5000 -max_q=5000" method="generated" points="3.0"/>
+                <test cmd="gen -mode=big_palindrome -min_n=5000 -max_n=5000 -min_n=5000 -max_q=5000" method="generated" points="3.0"/>
+                <test cmd="gen -max_n=60000 -max_q=60000 -upds=1" method="generated" points="5.0"/>
+                <test cmd="gen -max_n=70000 -max_q=70000 -upds=1" method="generated" points="5.0"/>
+                <test cmd="gen -max_n=80000 -max_q=80000 -upds=1" method="generated" points="4.0"/>
+                <test cmd="gen -min_n=89000 -max_n=90000 -min_q=89000 -max_q=90000 -upds=1" method="generated" points="5.0"/>
+                <test cmd="gen -mode=random -min_n=100000 -max_n=100000 -min_n=100000 -max_q=100000 -upds=1" method="generated" points="2.0"/>
+                <test cmd="gen -mode=big_palindrome -min_n=100000 -max_n=100000 -min_n=100000 -max_q=100000 -upds=1" method="generated" points="2.0"/>
+                <test cmd="gen -max_n=30000 -max_q=30000" method="generated" points="2.0"/>
+                <test cmd="gen -max_n=50000 -max_q=50000" method="generated" points="2.0"/>
+                <test cmd="gen -max_n=70000 -max_q=70000" method="generated" points="2.0"/>
+                <test cmd="gen -max_n=80000 -max_q=80000" method="generated" points="3.0"/>
+                <test cmd="gen -mode=random -min_n=80000 -max_n=80000 -min_n=80000 -max_q=80000" method="generated" points="3.0"/>
+                <test cmd="gen -mode=big_palindrome -min_n=80000 -max_n=80000 -min_n=80000 -max_q=80000" method="generated" points="4.0"/>
+                <test cmd="gen -min_n=140000 -max_n=150000 -min_q=140000 -max_q=150000" method="generated" points="2.0"/>
+                <test cmd="gen -min_n=160000 -max_n=170000 -min_q=160000 -max_q=170000" method="generated" points="2.0"/>
+                <test cmd="gen -min_n=170000 -max_n=180000 -min_q=170000 -max_q=180000" method="generated" points="3.0"/>
+                <test cmd="gen -min_n=190000 -max_n=200000 -min_q=190000 -max_q=200000" method="generated" points="3.0"/>
+                <test cmd="gen -mode=random -min_n=200000 -max_n=200000 -min_n=200000 -max_q=200000" method="generated" points="6.0"/>
+                <test cmd="gen -mode=big_palindrome -min_n=200000 -max_n=200000 -min_n=200000 -max_q=200000" method="generated" points="5.0"/>
+            </tests>
+        </testset>
+    </judging>
+    <files>
+        <resources>
+            <file path="files/olymp.sty"/>
+            <file path="files/problem.tex"/>
+            <file path="files/statements.ftl"/>
+            <file path="files/testlib.h" type="h.g++"/>
+        </resources>
+        <executables>
+            <executable>
+                <source path="files/gen.cpp" type="cpp.gcc14-64-msys2-g++23"/>
+                <binary path="files/gen.exe" type="exe.win32"/>
+            </executable>
+            <executable>
+                <source path="files/validator.cpp" type="cpp.gcc14-64-msys2-g++23"/>
+                <binary path="files/validator.exe" type="exe.win32"/>
+            </executable>
+        </executables>
+    </files>
+    <assets>
+        <checker name="std::ncmp.cpp" type="testlib">
+            <source path="files/check.cpp" type="cpp.g++17"/>
+            <binary path="check.exe" type="exe.win32"/>
+            <copy path="check.cpp"/>
+            <testset>
+                <test-count>0</test-count>
+                <input-path-pattern>files/tests/checker-tests/%02d</input-path-pattern>
+                <output-path-pattern>files/tests/checker-tests/%02d.o</output-path-pattern>
+                <answer-path-pattern>files/tests/checker-tests/%02d.a</answer-path-pattern>
+                <tests/>
+            </testset>
+        </checker>
+        <validators>
+            <validator>
+                <source path="files/validator.cpp" type="cpp.gcc14-64-msys2-g++23"/>
+                <binary path="files/validator.exe" type="exe.win32"/>
+                <testset>
+                    <test-count>0</test-count>
+                    <input-path-pattern>files/tests/validator-tests/%02d</input-path-pattern>
+                    <tests/>
+                </testset>
+            </validator>
+        </validators>
+        <solutions>
+            <solution tag="time-limit-exceeded-or-accepted">
+                <source path="solutions/Kirill22-tl.cpp" type="cpp.gcc14-64-msys2-g++23"/>
+                <binary path="solutions/Kirill22-tl.exe" type="exe.win32"/>
+            </solution>
+            <solution tag="accepted">
+                <source path="solutions/Kirill22.cpp" type="cpp.gcc14-64-msys2-g++23"/>
+                <binary path="solutions/Kirill22.exe" type="exe.win32"/>
+            </solution>
+            <solution tag="rejected">
+                <source path="solutions/ababa_solution.cpp" type="cpp.gcc14-64-msys2-g++23"/>
+                <binary path="solutions/ababa_solution.exe" type="exe.win32"/>
+            </solution>
+            <solution tag="time-limit-exceeded">
+                <source path="solutions/gpt_group1.cpp" type="cpp.g++17"/>
+                <binary path="solutions/gpt_group1.exe" type="exe.win32"/>
+            </solution>
+            <solution tag="time-limit-exceeded">
+                <source path="solutions/gpt_group3.cpp" type="cpp.g++17"/>
+                <binary path="solutions/gpt_group3.exe" type="exe.win32"/>
+            </solution>
+            <solution tag="rejected">
+                <source path="solutions/gpt_shot_1.cpp" type="cpp.g++17"/>
+                <binary path="solutions/gpt_shot_1.exe" type="exe.win32"/>
+            </solution>
+            <solution tag="rejected">
+                <source path="solutions/gpt_shot_2.cpp" type="cpp.g++17"/>
+                <binary path="solutions/gpt_shot_2.exe" type="exe.win32"/>
+            </solution>
+            <solution tag="rejected">
+                <source path="solutions/no_updates.cpp" type="cpp.gcc14-64-msys2-g++23"/>
+                <binary path="solutions/no_updates.exe" type="exe.win32"/>
+            </solution>
+            <solution tag="rejected">
+                <source path="solutions/nq100.cpp" type="cpp.gcc14-64-msys2-g++23"/>
+                <binary path="solutions/nq100.exe" type="exe.win32"/>
+            </solution>
+            <solution tag="rejected">
+                <source path="solutions/nq5000.cpp" type="cpp.gcc14-64-msys2-g++23"/>
+                <binary path="solutions/nq5000.exe" type="exe.win32"/>
+            </solution>
+            <solution tag="rejected">
+                <source path="solutions/nq80000.cpp" type="cpp.gcc14-64-msys2-g++23"/>
+                <binary path="solutions/nq80000.exe" type="exe.win32"/>
+            </solution>
+            <solution tag="rejected">
+                <source path="solutions/nqlog.cpp" type="cpp.gcc14-64-msys2-g++23"/>
+                <binary path="solutions/nqlog.exe" type="exe.win32"/>
+            </solution>
+            <solution tag="rejected">
+                <source path="solutions/nqlog_with_hasher.cpp" type="cpp.gcc14-64-msys2-g++23"/>
+                <binary path="solutions/nqlog_with_hasher.exe" type="exe.win32"/>
+            </solution>
+            <solution tag="main">
+                <source path="solutions/qlog2.cpp" type="cpp.gcc14-64-msys2-g++23"/>
+                <binary path="solutions/qlog2.exe" type="exe.win32"/>
+            </solution>
+            <solution tag="rejected">
+                <source path="solutions/qn2.cpp" type="cpp.gcc14-64-msys2-g++23"/>
+                <binary path="solutions/qn2.exe" type="exe.win32"/>
+            </solution>
+        </solutions>
+    </assets>
+    <properties>
+        <property name="tests-wellformed" value="true"/>
+    </properties>
+    <stresses>
+        <stress-count>3</stress-count>
+        <stress-path-pattern>stresses/%03d</stress-path-pattern>
+        <list>
+            <stress index="6" path="stresses/006"/>
+            <stress index="4" path="stresses/004"/>
+            <stress index="3" path="stresses/003"/>
+        </list>
+    </stresses>
+    <tags>
+        <tag value="strings"/>
+    </tags>
+</problem>

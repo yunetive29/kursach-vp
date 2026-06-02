@@ -1,0 +1,33 @@
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editors / IDE
+.vscode/
+.idea/
+*.swp
+*~
+
+# Build artifacts / binaries
+*.exe
+*.o
+*.obj
+*.out
+*.class
+*.pyc
+__pycache__/
+
+# Polygon generated/intermediate files
+*/tests/
+*/stresses/
+*/statements/
+*/files/tests/
+*.log
+*.aux
+*.dvi
+*.pdf
+
+# Local working files
+*.bak
+*.tmp

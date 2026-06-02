@@ -1,0 +1,147 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<problem revision="16" short-name="vp-geom-centroid" url="https://polygon.codeforces.com/p1uJrp5/SS_yunetive39/vp-geom-centroid">
+    <names>
+        <name language="russian" value="Высшая школа дерева"/>
+    </names>
+    <statements>
+        <statement charset="UTF-8" language="russian" mathjax="true" path="statements/russian/problem.tex" type="application/x-tex"/>
+        <statement charset="UTF-8" language="russian" mathjax="true" path="statements/.html/russian/problem.html" type="text/html"/>
+        <statement language="russian" path="statements/.pdf/russian/problem.pdf" type="application/pdf"/>
+    </statements>
+    <judging cpu-name="Intel(R) Core(TM) i3-8100 CPU @ 3.60GHz" cpu-speed="3600" input-file="" output-file="" run-count="1">
+        <testset name="tests">
+            <time-limit>3000</time-limit>
+            <memory-limit>268435456</memory-limit>
+            <test-count>40</test-count>
+            <input-path-pattern>tests/%02d</input-path-pattern>
+            <answer-path-pattern>tests/%02d.a</answer-path-pattern>
+            <tests>
+                <test method="manual" points="0.0" sample="true"/>
+                <test method="manual" points="0.0" sample="true"/>
+                <test method="manual" points="0.0" sample="true"/>
+                <test cmd="gen -mode=random -min_n=5 -max_n=10 -min_w=1 -max_w=10 -equal=1" method="generated" points="1.0"/>
+                <test cmd="gen -mode=random -min_n=10 -max_n=50 -min_w=1 -max_w=1000 -equal=1" method="generated" points="2.0"/>
+                <test cmd="gen -mode=random -min_n=100 -max_n=500 -min_w=1 -max_w=100000 -equal=1" method="generated" points="2.0"/>
+                <test cmd="gen -mode=random -min_n=1000 -max_n=5000 -min_w=1 -max_w=1000000 -equal=1" method="generated" points="2.0"/>
+                <test cmd="gen -mode=random -min_n=100000 -max_n=200000 -min_w=1 -max_w=10000000 -equal=1" method="generated" points="2.0"/>
+                <test cmd="gen -mode=random_parent -min_n=200000 -max_n=200000 -min_w=5000000 -max_w=10000000 -equal=1" method="generated" points="2.0"/>
+                <test cmd="gen -mode=random -min_n=1 -max_n=10 -min_w=1 -max_w=10" method="generated" points="2.0"/>
+                <test cmd="gen -mode=random -min_n=5 -max_n=50 -min_w=1 -max_w=10" method="generated" points="2.0"/>
+                <test cmd="gen -mode=random -min_n=5 -max_n=50 -min_w=1 -max_w=1000" method="generated" points="2.0"/>
+                <test cmd="gen -mode=random -min_n=5 -max_n=100 -min_w=1 -max_w=100000" method="generated" points="2.0"/>
+                <test cmd="gen -mode=random -min_n=5 -max_n=150 -min_w=1 -max_w=1000000" method="generated" points="2.0"/>
+                <test cmd="gen -mode=random -min_n=5 -max_n=180 -min_w=1 -max_w=10000000" method="generated" points="2.0"/>
+                <test cmd="gen -mode=random_parent -min_n=50 -max_n=200 -min_w=5000000 -max_w=10000000" method="generated" points="2.0"/>
+                <test cmd="gen -mode=random -min_n=1 -max_n=200 -min_w=1 -max_w=10" method="generated" points="2.0"/>
+                <test cmd="gen -mode=random -min_n=5 -max_n=300 -min_w=1 -max_w=1000" method="generated" points="2.0"/>
+                <test cmd="gen -mode=random -min_n=5 -max_n=800 -min_w=1 -max_w=100000" method="generated" points="3.0"/>
+                <test cmd="gen -mode=random -min_n=1 -max_n=1000 -min_w=1 -max_w=10" method="generated" points="3.0"/>
+                <test cmd="gen -mode=random -min_n=1 -max_n=1000 -min_w=1 -max_w=20" method="generated" points="3.0"/>
+                <test cmd="gen -mode=random -min_n=1 -max_n=1000 -min_w=90 -max_w=100" method="generated" points="3.0"/>
+                <test cmd="gen -mode=random -min_n=5 -max_n=1200 -min_w=1 -max_w=1000000" method="generated" points="3.0"/>
+                <test cmd="gen -mode=random -min_n=5 -max_n=1500 -min_w=1 -max_w=10000000" method="generated" points="3.0"/>
+                <test cmd="gen -mode=random_parent -min_n=50 -max_n=2000 -min_w=5000000 -max_w=10000000" method="generated" points="3.0"/>
+                <test cmd="gen -mode=bamboo -min_n=1 -max_n=2500 -min_w=1 -max_w=10" method="generated" points="3.0"/>
+                <test cmd="gen -mode=bamboo -min_n=5 -max_n=100000 -min_w=1 -max_w=1000" method="generated" points="3.0"/>
+                <test cmd="gen -mode=bamboo -min_n=5 -max_n=100000 -min_w=1 -max_w=100000" method="generated" points="3.0"/>
+                <test cmd="gen -mode=bamboo -min_n=5 -max_n=150000 -min_w=1 -max_w=1000000" method="generated" points="3.0"/>
+                <test cmd="gen -mode=bamboo -min_n=5 -max_n=150000 -min_w=1 -max_w=10000000" method="generated" points="3.0"/>
+                <test cmd="gen -mode=bamboo -min_n=100000 -max_n=150000 -min_w=5000000 -max_w=10000000" method="generated" points="3.0"/>
+                <test cmd="gen -mode=random -min_n=50000 -max_n=200000 -min_w=1 -max_w=10" method="generated" points="3.0"/>
+                <test cmd="gen -mode=random -min_n=50000 -max_n=200000 -min_w=1 -max_w=1000" method="generated" points="3.0"/>
+                <test cmd="gen -mode=random -min_n=50000 -max_n=200000 -min_w=1 -max_w=100000" method="generated" points="3.0"/>
+                <test cmd="gen -mode=random -min_n=50000 -max_n=200000 -min_w=1 -max_w=1000000" method="generated" points="3.0"/>
+                <test cmd="gen -mode=random -min_n=50000 -max_n=200000 -min_w=1 -max_w=10000000" method="generated" points="4.0"/>
+                <test cmd="gen -mode=random -min_n=100000 -max_n=200000 -min_w=5000000 -max_w=10000000" method="generated" points="4.0"/>
+                <test cmd="gen -mode=random -min_n=150000 -max_n=200000 -min_w=10 -max_w=20" method="generated" points="4.0"/>
+                <test cmd="gen -mode=random -min_n=150000 -max_n=200000 -min_w=100 -max_w=110" method="generated" points="4.0"/>
+                <test cmd="gen -mode=random -min_n=150000 -max_n=200000 -min_w=9999990 -max_w=10000000" method="generated" points="4.0"/>
+            </tests>
+        </testset>
+    </judging>
+    <files>
+        <resources>
+            <file path="files/limits.h" type="h.g++"/>
+            <file path="files/olymp.sty"/>
+            <file path="files/problem.tex"/>
+            <file path="files/statements.ftl"/>
+            <file path="files/testlib.h" type="h.g++"/>
+        </resources>
+        <executables>
+            <executable>
+                <source path="files/gen.cpp" type="cpp.gcc14-64-msys2-g++23"/>
+                <binary path="files/gen.exe" type="exe.win32"/>
+            </executable>
+            <executable>
+                <source path="files/validator.cpp" type="cpp.gcc14-64-msys2-g++23"/>
+                <binary path="files/validator.exe" type="exe.win32"/>
+            </executable>
+        </executables>
+    </files>
+    <assets>
+        <checker name="std::ncmp.cpp" type="testlib">
+            <source path="files/check.cpp" type="cpp.g++17"/>
+            <binary path="check.exe" type="exe.win32"/>
+            <copy path="check.cpp"/>
+            <testset>
+                <test-count>0</test-count>
+                <input-path-pattern>files/tests/checker-tests/%02d</input-path-pattern>
+                <output-path-pattern>files/tests/checker-tests/%02d.o</output-path-pattern>
+                <answer-path-pattern>files/tests/checker-tests/%02d.a</answer-path-pattern>
+                <tests/>
+            </testset>
+        </checker>
+        <validators>
+            <validator>
+                <source path="files/validator.cpp" type="cpp.gcc14-64-msys2-g++23"/>
+                <binary path="files/validator.exe" type="exe.win32"/>
+                <testset>
+                    <test-count>1</test-count>
+                    <input-path-pattern>files/tests/validator-tests/%02d</input-path-pattern>
+                    <tests>
+                        <test verdict="valid"/>
+                    </tests>
+                </testset>
+            </validator>
+        </validators>
+        <solutions>
+            <solution tag="rejected">
+                <source path="solutions/asafiul_no_centroids_tl.cpp" type="cpp.gcc14-64-msys2-g++23"/>
+                <binary path="solutions/asafiul_no_centroids_tl.exe" type="exe.win32"/>
+            </solution>
+            <solution tag="rejected">
+                <source path="solutions/asafiul_no_long_long_wa.cpp" type="cpp.gcc14-64-msys2-g++23"/>
+                <binary path="solutions/asafiul_no_long_long_wa.exe" type="exe.win32"/>
+            </solution>
+            <solution tag="accepted">
+                <source path="solutions/asafiul_ok.cpp" type="cpp.gcc14-64-msys2-g++23"/>
+                <binary path="solutions/asafiul_ok.exe" type="exe.win32"/>
+            </solution>
+            <solution tag="rejected">
+                <source path="solutions/equalw_solution.cpp" type="cpp.gcc14-64-msys2-g++23"/>
+                <binary path="solutions/equalw_solution.exe" type="exe.win32"/>
+            </solution>
+            <solution tag="main">
+                <source path="solutions/main_solution.cpp" type="cpp.gcc14-64-msys2-g++23"/>
+                <binary path="solutions/main_solution.exe" type="exe.win32"/>
+            </solution>
+            <solution tag="rejected">
+                <source path="solutions/slow_n2.cpp" type="cpp.gcc14-64-msys2-g++23"/>
+                <binary path="solutions/slow_n2.exe" type="exe.win32"/>
+            </solution>
+        </solutions>
+    </assets>
+    <properties>
+        <property name="tests-wellformed" value="true"/>
+    </properties>
+    <stresses>
+        <stress-count>1</stress-count>
+        <stress-path-pattern>stresses/%03d</stress-path-pattern>
+        <list>
+            <stress index="1" path="stresses/001"/>
+        </list>
+    </stresses>
+    <tags>
+        <tag value="tree"/>
+    </tags>
+</problem>
